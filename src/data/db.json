@@ -1,0 +1,62 @@
+{
+  "products": [
+    {
+      "_id": "p_mn0xqw9pdmpv8e20m",
+      "name": "tshirts",
+      "price": 250,
+      "image": "/assets/tshirt1.png",
+      "category": "T-Shirts",
+      "description": "sdfghjkl;'",
+      "createdAt": "2026-06-01T13:15:12.694Z",
+      "updatedAt": "2026-06-01T13:15:12.694Z"
+    },
+    {
+      "_id": "p_6u5bliipimpv8fd2k",
+      "name": "hoodies",
+      "price": 500,
+      "image": "/assets/tshirt1.png",
+      "category": "Hoodies",
+      "description": "asdtyui",
+      "createdAt": "2026-06-01T13:16:13.676Z",
+      "updatedAt": "2026-06-01T13:17:05.841Z"
+    }
+  ],
+  "categories": [
+    {
+      "_id": "cat-1",
+      "name": "T-Shirts",
+      "colorClass": "bg-blue-50 text-blue-600 group-hover:bg-blue-600 group-hover:text-white",
+      "borderClass": "hover:border-blue-500 hover:shadow-blue-50/50"
+    },
+    {
+      "_id": "cat-2",
+      "name": "Hoodies",
+      "colorClass": "bg-amber-50 text-amber-600 group-hover:bg-amber-600 group-hover:text-white",
+      "borderClass": "hover:border-amber-500 hover:shadow-amber-50/50",
+      "updatedAt": "2026-06-01T13:16:43.708Z"
+    },
+    {
+      "_id": "cat-3",
+      "name": "Mugs",
+      "colorClass": "bg-amber-50 text-amber-600 group-hover:bg-amber-600 group-hover:text-white",
+      "borderClass": "hover:border-amber-500 hover:shadow-amber-50/50"
+    },
+    {
+      "_id": "cat-4",
+      "name": "Bags",
+      "colorClass": "bg-indigo-50 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white",
+      "borderClass": "hover:border-indigo-500 hover:shadow-indigo-50/50"
+    }
+  ],
+  "users": [
+    {
+      "_id": "user-admin",
+      "name": "Admin",
+      "email": "admin@printwala.com",
+      "passwordSalt": "63da3e4e1b888fdf968641356f936720",
+      "passwordHash": "fdba332f3f16236118b61d35d894da26f7038c988d793db37473820ca43e88a9b02dae8bcc05a84e930a6a7b6afcfefbb97a0db5a58493f2d49eb8d2bac88cbf",
+      "role": "admin"
+    }
+  ],
+  "sessions": []
+}
